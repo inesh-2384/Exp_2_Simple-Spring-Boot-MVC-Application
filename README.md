@@ -141,4 +141,7 @@ public class HomeController {
 ### application.properties:
  server.port=8081
 
+# OUTPUT
+<img width="1055" height="644" alt="Screenshot 2026-12-11 091406" src="https://github.com/user-attachments/assets/2a7ab6bb-83cf-4778-b772-f7c67975da6a" />
+
 
